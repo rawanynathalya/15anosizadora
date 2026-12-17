@@ -1,12 +1,7 @@
 SITE DOS 15 ANOS DA IZADORA
 
-1. Extraia este arquivo ZIP.
-2. No repositório do GitHub, envie/substitua os arquivos:
-   index.html, style.css, script.js, config.js,
-   flores-canto-superior.png e flores-canto-inferior.png.
-3. Mantenha também convite-original-izadora.jpg no repositório.
-4. Confirme as alterações e aguarde o GitHub Pages atualizar.
+Esta versão usa UMA única imagem floral completa no fundo, centralizada atrás do convite.
+Não há mais flores divididas em cantos. A imagem fica suave para preservar a leitura.
 
-A abertura preserva o visual aprovado: número 15 em azul, Izadora em caligrafia,
-fundo marfim, moldura dupla e flores azuis sem os fundos retangulares.
-O RSVP envia nome e quantidade de convidados para o WhatsApp configurado em config.js.
+No GitHub, envie/substitua index.html e style.css. Mantenha os demais arquivos e imagens.
+Mantenha também convite-original-izadora.jpg, flores-canto-superior.png e flores-canto-inferior.png.

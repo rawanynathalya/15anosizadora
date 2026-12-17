@@ -3,9 +3,7 @@
 html{scroll-behavior:smooth}
 body{margin:0;min-height:100vh;color:var(--navy);background:var(--paper);font-family:'Cormorant Garamond',Georgia,serif;overflow-x:hidden}
 body:before{content:"";position:fixed;inset:16px;border:1px solid rgba(32,38,111,.8);pointer-events:none;z-index:8}
-.floral{position:fixed;z-index:0;pointer-events:none;background-repeat:no-repeat;background-size:contain}
-.floral-top{top:-18px;left:-16px;width:min(48vw,460px);height:min(55vh,520px);background-image:url("flores-canto-superior.png");background-position:top left}
-.floral-bottom{right:-12px;bottom:-18px;width:min(44vw,420px);height:min(48vh,450px);background-image:url("flores-canto-inferior.png");background-position:bottom right}
+.floral-backdrop{position:fixed;z-index:0;pointer-events:none;inset:0;opacity:.34;background-image:url("flores-canto-superior.png");background-repeat:no-repeat;background-position:center center;background-size:min(82vw,650px) auto}
 .wash{position:fixed;z-index:0;pointer-events:none;width:230px;height:390px;opacity:.24;filter:blur(1px)}
 .wash-left{left:-130px;bottom:9%;background:radial-gradient(ellipse,#7fa4c8 0%,#dbe7f2 50%,transparent 72%)}
 .wash-right{right:-130px;top:22%;background:radial-gradient(ellipse,#7fa4c8 0%,#dbe7f2 50%,transparent 72%)}
@@ -53,5 +51,5 @@ h1{font-family:'Great Vibes',cursive;font-size:clamp(5rem,18vw,7rem);font-weight
 .rsvp-card h2{font-family:'Great Vibes',cursive;font-size:3.8rem;font-weight:400;margin:4px 0;color:var(--navy)}.rsvp-card>p:not(.eyebrow){font-size:1.1rem;line-height:1.25;color:#62718d}
 form{text-align:left;display:flex;flex-direction:column;gap:9px;margin-top:20px}label{font-family:'Playfair Display',serif;font-size:.9rem;font-weight:600;margin-top:8px}input,select{width:100%;padding:14px;border:1px solid #bdcddd;background:#fff;color:var(--navy);font:1rem 'Cormorant Garamond',serif}input:focus,select:focus{outline:2px solid #9bb6d2;outline-offset:1px}.submit-button{width:100%;margin-top:12px;min-height:50px}.submit-button span{color:#e6d3a6;margin-left:8px}.form-help{text-align:center;font-size:.95rem!important;font-style:italic}
 footer{padding:26px 10px 10px}footer p{font-size:1.25rem;font-style:italic}.footer-name{display:block;font-size:4rem}.footer-date{font-family:'Playfair Display',serif;font-size:.85rem;letter-spacing:.2em;font-style:normal}
-@media(max-width:600px){main{padding:25px 15px 55px}.intro-card{padding:34px 17px 29px}.floral-top{width:58vw;height:38vh;opacity:.95}.floral-bottom{width:54vw;height:37vh;opacity:.95}.fine-frame{padding:27px 13px 20px}.action-grid{grid-template-columns:1fr}.address{font-size:1.08rem}.eyebrow{font-size:.66rem}}
+@media(max-width:600px){main{padding:25px 15px 55px}.intro-card{padding:34px 17px 29px}.floral-backdrop{opacity:.27;background-size:min(105vw,520px) auto;background-position:center 48%}.fine-frame{padding:27px 13px 20px}.action-grid{grid-template-columns:1fr}.address{font-size:1.08rem}.eyebrow{font-size:.66rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
