@@ -24,7 +24,7 @@
         <p class="intro-script">Izadora</p>
         <p class="intro-subtitle">MEUS QUINZE ANOS</p>
         <div class="bloom" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><i></i></div>
-        <button class="open-button" id="openInvite" type="button">Abrir meu convite <span aria-hidden="true">✦</span></button>
+        <button class="open-button" id="openInvite" type="button" onclick="window.__openIzadoraInvite && window.__openIzadoraInvite()">Abrir meu convite <span aria-hidden="true">✦</span></button>
         <p class="small-note">Prepare o coração para celebrar comigo!</p>
       </div>
     </section>
@@ -73,4 +73,53 @@
             </li>
             <li>
               <strong>2. Pontualidade</strong>
-              <p>Procure chegar no horário indicado para aproveitar todos os momentos da celebração
+              <p>Procure chegar no horário indicado para aproveitar todos os momentos da celebração.</p>
+            </li>
+            <li>
+              <strong>3. Traje</strong>
+              <p>Vista-se para uma noite especial! Pedimos apenas que evite roupas em tons de azul, reservados para a identidade visual da debutante.</p>
+            </li>
+            <li>
+              <strong>4. Convite individual</strong>
+              <p>A entrada será permitida somente aos convidados que receberam o convite.</p>
+            </li>
+            <li>
+              <strong>5. Cuide do espaço</strong>
+              <p>Ajude-nos a manter o ambiente organizado e agradável durante toda a comemoração.</p>
+            </li>
+            <li>
+              <strong>6. Registros da noite</strong>
+              <p>Fotografe, registre e aproveite cada momento, mas não deixe de viver a festa para além das telas!</p>
+            </li>
+            <li>
+              <strong>7. Sem acompanhantes extras</strong>
+              <p>Não será permitida a inclusão de acompanhantes que não estejam previamente convidados. Cada convite é pessoal e intransferível.</p>
+            </li>
+          </ol>
+
+          <p class="guides-closing">Sua presença é o nosso maior presente. Esperamos você para celebrar essa noite inesquecível! 💙</p>
+        </section>
+
+        <section class="rsvp-card" id="rsvp">
+          <p class="eyebrow">VAI SER MUITO ESPECIAL TER VOCÊ COMIGO</p>
+          <h2>Confirme sua presença</h2>
+          <p>Preencha seu nome e a quantidade de pessoas. Sua confirmação será encaminhada pelo WhatsApp.</p>
+          <form id="rsvpForm">
+            <label for="guestName">Nome completo</label>
+            <input id="guestName" name="guestName" type="text" placeholder="Digite seu nome" autocomplete="name" required maxlength="90">
+            <label for="guestCount">Quantidade de pessoas (incluindo você)</label>
+            <select id="guestCount" name="guestCount" required>
+              <option value="1">1 pessoa</option><option value="2">2 pessoas</option><option value="3">3 pessoas</option><option value="4">4 pessoas</option><option value="5">5 pessoas</option><option value="6">6 pessoas</option>
+            </select>
+            <button class="submit-button" type="submit">Enviar confirmação <span>✦</span></button>
+            <p class="form-help" id="formHelp">O WhatsApp abrirá com sua mensagem pronta. Depois, toque em enviar.</p>
+          </form>
+        </section>
+        <footer><p>Com carinho, espero você!</p><span class="footer-name">Izadora</span><p class="footer-date">27 • 02 • 2027</p></footer>
+      </div>
+    </section>
+  </main>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
