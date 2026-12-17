@@ -9,8 +9,8 @@ Arquivos desta versão:
 - convite-original-izadora.jpg (arte original de referência)
 
 O visual usa as fontes do convite original: Bodoni Moda, Allura e Cormorant Garamond.
-A composição floral completa aparece na lateral, sem ser cortada em flores de cantos.
-A segunda página apresenta “15 anos da Izadora”.
+A composição floral completa aparece no canto superior esquerdo da segunda página.
+Na segunda página, o título aparece uma única vez: “15 anos da Izadora”.
 As confirmações de presença são encaminhadas para o WhatsApp 62993284854.
 
 COMO ATUALIZAR NO GITHUB:
