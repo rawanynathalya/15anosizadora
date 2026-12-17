@@ -17,6 +17,7 @@ document.getElementById("openInvite").addEventListener("click", () => {
   intro.classList.add("leaving");
   window.setTimeout(() => {
     intro.classList.add("hidden");
+    intro.classList.remove("leaving");
     invitation.classList.remove("hidden");
     window.scrollTo({ top: 0, behavior: "smooth" });
   }, 850);
