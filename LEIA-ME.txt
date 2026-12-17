@@ -1,26 +1,12 @@
-CONVITE INTERATIVO — 15 ANOS DA IZADORA | NOVA ABERTURA
+SITE DOS 15 ANOS DA IZADORA
 
-Esta versão substitui o envelope por uma abertura mais alegre e delicada: um cartão com o número 15, o nome Izadora em caligrafia elegante, uma pequena flor animada e pontos de luz. Ao tocar em “Abrir meu convite”, o cartão se dissolve suavemente e revela o convite.
+1. Extraia este arquivo ZIP.
+2. No repositório do GitHub, envie/substitua os arquivos:
+   index.html, style.css, script.js, config.js,
+   flores-canto-superior.png e flores-canto-inferior.png.
+3. Mantenha também convite-original-izadora.jpg no repositório.
+4. Confirme as alterações e aguarde o GitHub Pages atualizar.
 
-O visual mantém as cores azul-marinho e azul-royal e utiliza os mesmos recortes florais do convite original.
-
-ARQUIVOS PARA ENVIAR AO REPOSITÓRIO (todos na página principal):
-- index.html
-- style.css
-- script.js
-- config.js
-- flores-canto-superior.png
-- flores-canto-inferior.png
-- convite-original-izadora.jpg (opcional, apenas referência)
-
-O WhatsApp de confirmação já está configurado. O formulário abre a conversa com nome e quantidade de convidados preenchidos; a pessoa ainda precisa tocar em ENVIAR.
-
-ATUALIZAÇÃO NO GITHUB:
-1. Abra o repositório 15anosizadora.
-2. Entre em Código.
-3. Escolha Adicionar arquivo > Carregar arquivos.
-4. Envie os arquivos acima e confirme a substituição dos arquivos existentes.
-5. Clique em Confirmar alterações.
-6. Aguarde alguns minutos e atualize o site publicado.
-
-As imagens florais estão referenciadas diretamente na página principal, sem pasta assets.
+A abertura preserva o visual aprovado: número 15 em azul, Izadora em caligrafia,
+fundo marfim, moldura dupla e flores azuis sem os fundos retangulares.
+O RSVP envia nome e quantidade de convidados para o WhatsApp configurado em config.js.

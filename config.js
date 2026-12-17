@@ -1,7 +1,2 @@
-// Dados principais do convite da Izadora.
-const CONFIG = {
-  nome: "Izadora",
-  data: "27 de fevereiro de 2027",
-  horario: "20:00",
-  whatsapp: "62993284854"
-};
+// Número que receberá as confirmações pelo WhatsApp.
+window.INVITE_CONFIG = { whatsappNumber: "5562993284854" };
