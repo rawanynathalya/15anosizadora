@@ -1,30 +1,26 @@
-CONVITE INTERATIVO — 15 ANOS DA IZADORA
+CONVITE INTERATIVO — 15 ANOS DA IZADORA | NOVA ABERTURA
 
-Esta versão foi refeita para combinar com a arte original:
-- azul-marinho e azul-royal;
-- fundo branco suave e moldura fina;
-- fontes serifadas elegantes e caligrafia semelhante à do convite;
-- flores retiradas dos cantos da própria arte enviada;
-- envelope animado, contagem regressiva, mapa e formulário de confirmação.
+Esta versão substitui o envelope por uma abertura mais alegre e delicada: um cartão com o número 15, o nome Izadora em caligrafia elegante, uma pequena flor animada e pontos de luz. Ao tocar em “Abrir meu convite”, o cartão se dissolve suavemente e revela o convite.
 
-ARQUIVOS
-- index.html: conteúdo do site.
-- style.css: cores, fontes, moldura e decoração floral.
-- script.js: animação de abertura, contador e confirmação.
-- config.js: WhatsApp configurado.
-- assets/: arte original e recortes das flores.
+O visual mantém as cores azul-marinho e azul-royal e utiliza os mesmos recortes florais do convite original.
 
-WHATSAPP
-O número está configurado como 5562993284854.
-O formulário abre uma conversa com a mensagem preenchida. A pessoa ainda precisa tocar em ENVIAR no WhatsApp.
+ARQUIVOS PARA ENVIAR AO REPOSITÓRIO (todos na página principal):
+- index.html
+- style.css
+- script.js
+- config.js
+- flores-canto-superior.png
+- flores-canto-inferior.png
+- convite-original-izadora.jpg (opcional, apenas referência)
 
-COMO ATUALIZAR O SITE NO GITHUB
-1. Extraia este arquivo ZIP.
-2. Abra o repositório 15anosizadora.
-3. Na página principal, escolha Adicionar arquivo e depois Carregar arquivos.
-4. Envie index.html, style.css, script.js e config.js, além da pasta assets inteira.
-5. Se o GitHub perguntar se deseja substituir arquivos existentes, confirme.
-6. Finalize em Confirmar alterações.
+O WhatsApp de confirmação já está configurado. O formulário abre a conversa com nome e quantidade de convidados preenchidos; a pessoa ainda precisa tocar em ENVIAR.
 
-IMPORTANTE
-O endereço público do site continua sendo o mesmo. O GitHub Pages atualiza a publicação após receber os novos arquivos. Aguarde alguns minutos e atualize o site.
+ATUALIZAÇÃO NO GITHUB:
+1. Abra o repositório 15anosizadora.
+2. Entre em Código.
+3. Escolha Adicionar arquivo > Carregar arquivos.
+4. Envie os arquivos acima e confirme a substituição dos arquivos existentes.
+5. Clique em Confirmar alterações.
+6. Aguarde alguns minutos e atualize o site publicado.
+
+As imagens florais estão referenciadas diretamente na página principal, sem pasta assets.
