@@ -1,31 +1,30 @@
-# Convite interativo — 15 anos da Izadora
+CONVITE INTERATIVO — 15 ANOS DA IZADORA
 
-## O que está incluído
-- `index.html`: estrutura do convite.
-- `style.css`: aparência, envelope e animações.
-- `script.js`: abertura, pétalas, contagem regressiva e formulário.
-- `config.js`: número de WhatsApp que receberá as confirmações.
-- `assets/convite-izadora.jpg`: arte original enviada como referência.
+Esta versão foi refeita para combinar com a arte original:
+- azul-marinho e azul-royal;
+- fundo branco suave e moldura fina;
+- fontes serifadas elegantes e caligrafia semelhante à do convite;
+- flores retiradas dos cantos da própria arte enviada;
+- envelope animado, contagem regressiva, mapa e formulário de confirmação.
 
-## Antes de publicar
-1. Abra `config.js`.
-2. No campo `whatsappNumber`, coloque o número da família com 55 + DDD + número, somente dígitos.
-   Exemplo fictício: `5562999999999`.
-3. Salve o arquivo.
+ARQUIVOS
+- index.html: conteúdo do site.
+- style.css: cores, fontes, moldura e decoração floral.
+- script.js: animação de abertura, contador e confirmação.
+- config.js: WhatsApp configurado.
+- assets/: arte original e recortes das flores.
 
-O formulário não grava respostas em um banco de dados. Ele prepara a mensagem e abre o WhatsApp para o convidado tocar em Enviar. Para receber confirmações sem depender do WhatsApp, será necessário conectar um formulário/serviço externo.
+WHATSAPP
+O número está configurado como 5562993284854.
+O formulário abre uma conversa com a mensagem preenchida. A pessoa ainda precisa tocar em ENVIAR no WhatsApp.
 
-## Publicar gratuitamente no GitHub Pages
-1. Crie um repositório público chamado `15-anos-izadora`.
-2. Envie todos os arquivos e a pasta `assets` para a raiz do repositório.
-3. No repositório, abra Settings → Pages.
-4. Em Build and deployment, escolha Deploy from a branch.
-5. Selecione `main` e `/ (root)`, depois Save.
-6. Aguarde a publicação e abra o endereço indicado pelo GitHub Pages.
+COMO ATUALIZAR O SITE NO GITHUB
+1. Extraia este arquivo ZIP.
+2. Abra o repositório 15anosizadora.
+3. Na página principal, escolha Adicionar arquivo e depois Carregar arquivos.
+4. Envie index.html, style.css, script.js e config.js, além da pasta assets inteira.
+5. Se o GitHub perguntar se deseja substituir arquivos existentes, confirme.
+6. Finalize em Confirmar alterações.
 
-## Dados do convite
-- Data: 27 de fevereiro de 2027
-- Horário: 20h
-- Local informado na arte: Espaço 10, R. 10-A, Quadra 12, Lote 08, St. Garavelo, Res. Park, Aparecida de Goiânia - GO.
-
-O link do mapa é uma busca pelo nome do espaço e pela cidade. Confira o endereço/pino no Google Maps antes de compartilhar.
+IMPORTANTE
+O endereço público do site continua sendo o mesmo. O GitHub Pages atualiza a publicação após receber os novos arquivos. Aguarde alguns minutos e atualize o site.

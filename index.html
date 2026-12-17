@@ -3,21 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#17275f">
+  <meta name="theme-color" content="#20266f">
   <meta name="description" content="Convite especial para os 15 anos da Izadora.">
   <title>Izadora | 15 anos</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600;6..96,700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="petal-field" aria-hidden="true"></div>
+  <div class="floral floral-top" aria-hidden="true"></div>
+  <div class="floral floral-bottom" aria-hidden="true"></div>
+  <div class="watercolor watercolor-left" aria-hidden="true"></div>
+  <div class="watercolor watercolor-right" aria-hidden="true"></div>
 
   <main>
     <section class="intro" id="intro" aria-label="Abertura do convite">
-      <p class="eyebrow">VOCÊ É NOSSO CONVIDADO ESPECIAL</p>
-      <h1>Uma noite encantada</h1>
+      <p class="eyebrow">UM CONVITE ESPECIAL</p>
+      <h1>Uma noite para celebrar</h1>
       <p class="intro-name">Izadora</p>
       <p class="intro-age">15 anos</p>
       <button class="envelope-button" id="openInvite" type="button" aria-label="Abrir convite">
@@ -28,68 +31,73 @@
         </span>
         <span class="open-label">Toque para abrir</span>
       </button>
-      <p class="small-note">Com carinho, preparamos uma noite inesquecível.</p>
+      <p class="small-note">Você faz parte desse momento especial.</p>
     </section>
 
     <section class="invitation hidden" id="invitation">
-      <div class="top-flower" aria-hidden="true">✿</div>
-      <p class="eyebrow">COM ALEGRIA, CONVIDAMOS VOCÊ</p>
-      <h2>Izadora</h2>
-      <p class="script-title">15 anos</p>
-      <p class="invite-copy">Uma noite especial merece ser compartilhada com pessoas especiais. Venha celebrar esse momento comigo!</p>
+      <div class="fine-frame">
+        <p class="eyebrow">VENHA COMEMORAR ESSE DIA ESPECIAL COMIGO</p>
+        <p class="age-number">15</p>
+        <p class="anniversary">Aniversário</p>
+        <h2>Izadora</h2>
+        <p class="invite-copy">Será uma alegria ter você comigo para celebrar uma noite inesquecível!</p>
 
-      <div class="poster-wrap">
-        <img src="assets/convite-izadora.jpg" alt="Convite original dos 15 anos da Izadora com flores azuis">
-      </div>
-
-      <div class="countdown-card">
-        <p class="eyebrow">A CONTAGEM REGRESSIVA COMEÇOU</p>
-        <div class="countdown" aria-live="polite">
-          <div><strong id="days">—</strong><span>dias</span></div>
-          <div><strong id="hours">—</strong><span>horas</span></div>
-          <div><strong id="minutes">—</strong><span>minutos</span></div>
-          <div><strong id="seconds">—</strong><span>segundos</span></div>
+        <div class="date-line">
+          <div class="date-side"><span>SÁBADO</span><strong>FEVEREIRO</strong></div>
+          <div class="date-number">27</div>
+          <div class="date-side"><span>ÀS</span><strong>20:00</strong></div>
         </div>
+        <p class="venue">ESPAÇO 10</p>
+        <p class="address">R. 10-A, Quadra 12 - Lote 08 - St. Garavelo<br>Res. Park, Aparecida de Goiânia - GO</p>
+
+        <div class="countdown-card">
+          <p class="eyebrow">FALTA POUCO PARA NOS ENCONTRARMOS</p>
+          <div class="countdown" aria-live="polite">
+            <div><strong id="days">—</strong><span>dias</span></div>
+            <div><strong id="hours">—</strong><span>horas</span></div>
+            <div><strong id="minutes">—</strong><span>minutos</span></div>
+            <div><strong id="seconds">—</strong><span>segundos</span></div>
+          </div>
+        </div>
+
+        <div class="action-grid">
+          <a class="action-button" href="https://www.google.com/maps/search/?api=1&query=Espa%C3%A7o+10%2C+Rua+10-A%2C+Quadra+12%2C+Lote+08%2C+Setor+Garavelo%2C+Aparecida+de+Goi%C3%A2nia%2C+GO" target="_blank" rel="noopener">
+            <span>⌖</span> Como chegar
+          </a>
+          <a class="action-button secondary" href="#rsvp">
+            <span>♡</span> Confirmar presença
+          </a>
+        </div>
+
+        <section class="rsvp-card" id="rsvp">
+          <p class="eyebrow">SUA PRESENÇA VAI DEIXAR A NOITE AINDA MAIS ESPECIAL</p>
+          <h3>Confirme sua presença</h3>
+          <p>Preencha seu nome e a quantidade de pessoas. Sua confirmação será encaminhada pelo WhatsApp.</p>
+          <form id="rsvpForm">
+            <label for="guestName">Nome completo</label>
+            <input id="guestName" name="guestName" type="text" placeholder="Digite seu nome" autocomplete="name" required maxlength="90">
+            <label for="guestCount">Quantidade de pessoas (incluindo você)</label>
+            <select id="guestCount" name="guestCount" required>
+              <option value="1">1 pessoa</option>
+              <option value="2">2 pessoas</option>
+              <option value="3">3 pessoas</option>
+              <option value="4">4 pessoas</option>
+              <option value="5">5 pessoas</option>
+              <option value="6">6 pessoas</option>
+            </select>
+            <button class="submit-button" type="submit">Enviar confirmação</button>
+            <p class="form-help" id="formHelp">O WhatsApp abrirá com sua mensagem pronta. Depois, toque em enviar.</p>
+          </form>
+        </section>
+
+        <footer>
+          <p>Espero você para comemorar comigo!</p>
+          <span class="footer-name">Izadora</span>
+          <p class="footer-date">27 • 02 • 2027</p>
+        </footer>
       </div>
-
-      <div class="action-grid">
-        <a class="action-button" id="mapLink" href="https://www.google.com/maps/search/?api=1&query=Espa%C3%A7o+10+Aparecida+de+Goi%C3%A2nia+GO" target="_blank" rel="noopener">
-          <span>⌖</span> Como chegar
-        </a>
-        <a class="action-button secondary" href="#rsvp">
-          <span>♡</span> Confirmar presença
-        </a>
-      </div>
-
-      <section class="rsvp-card" id="rsvp">
-        <p class="eyebrow">VAI SER UMA ALEGRIA TER VOCÊ LÁ</p>
-        <h3>Confirme sua presença</h3>
-        <p>Preencha os campos abaixo. Ao enviar, sua confirmação será encaminhada pelo WhatsApp.</p>
-        <form id="rsvpForm">
-          <label for="guestName">Seu nome</label>
-          <input id="guestName" name="guestName" type="text" placeholder="Digite seu nome completo" autocomplete="name" required maxlength="90">
-          <label for="guestCount">Quantidade de pessoas (incluindo você)</label>
-          <select id="guestCount" name="guestCount" required>
-            <option value="1">1 pessoa</option>
-            <option value="2">2 pessoas</option>
-            <option value="3">3 pessoas</option>
-            <option value="4">4 pessoas</option>
-            <option value="5">5 pessoas</option>
-            <option value="6">6 pessoas</option>
-          </select>
-          <button class="submit-button" type="submit">Enviar confirmação pelo WhatsApp</button>
-          <p class="form-help" id="formHelp">A confirmação será aberta no WhatsApp para você enviar.</p>
-        </form>
-      </section>
-
-      <footer>
-        <p>Esperamos você para celebrar esse capítulo tão especial.</p>
-        <span class="footer-name">Izadora</span>
-        <p class="footer-date">27 • 02 • 2027</p>
-      </footer>
     </section>
   </main>
-
   <script src="config.js"></script>
   <script src="script.js"></script>
 </body>
