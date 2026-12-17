@@ -19,8 +19,11 @@ body::before {
   pointer-events: none; z-index: 8;
 }
 
-/* Flores maiores como composição nos cantos sem invadir o título */
-.invitation { position: relative; isolation: isolate; padding-top: 12px; }
+/* Flores como composição nos cantos tanto na capa quanto no convite */
+.intro,
+.invitation { position: relative; isolation: isolate; }
+.invitation { padding-top: 12px; }
+
 .floral-corner {
   position: absolute; z-index: 2; pointer-events: none;
   width: clamp(165px, 27vw, 255px); height: auto;
@@ -40,10 +43,10 @@ body::before {
 .sparkle { position: absolute; width: 5px; height: 5px; border-radius: 50%; background: #789dc2; opacity: 0; animation: twinkle 4s ease-in-out infinite; }
 @keyframes twinkle { 0%,100% { opacity: 0; transform: scale(.5); } 50% { opacity: .55; transform: scale(1.15); } }
 main { position: relative; z-index: 2; width: min(100%, 900px); margin: 0 auto; padding: 28px 22px 70px; }
-.intro { min-height: calc(100svh - 35px); display: grid; place-items: center; text-align: center; padding: 18px 0; }
+.intro { min-height: calc(100svh - 35px); display: grid; place-items: center; text-align: center; padding: 28px 0; }
 .intro-card {
-  width: min(100%, 700px); position: relative; padding: 48px 30px 40px;
-  background: rgba(251,250,249,.86); border: 1px solid rgba(32,38,111,.58);
+  width: min(100%, 700px); position: relative; z-index: 3; padding: 48px 30px 40px;
+  background: rgba(251,250,249,.88); border: 1px solid rgba(32,38,111,.58);
   box-shadow: 0 20px 65px rgba(32,38,111,.09); backdrop-filter: blur(5px);
   animation: card-arrive 1.1s both;
 }
@@ -121,6 +124,7 @@ footer { padding: 26px 10px 10px; position: relative; z-index: 3; } footer p { f
   .floral-corner { width: clamp(125px, 34vw, 185px); opacity: .95; }
   .floral-top-left { top: -10px; left: -12px; }
   .floral-bottom-right { bottom: -12px; right: -12px; }
+  .intro { padding: 48px 0; }
   .intro-card { padding: 34px 17px 29px; background: rgba(251,250,249,.91); }
   .fine-frame { padding: 84px 14px 32px; }
   h1.event-title { font-size: clamp(3.3rem, 12vw, 4.6rem); margin-top: 8px; margin-bottom: 18px; max-width: 320px; }
