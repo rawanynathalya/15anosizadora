@@ -108,6 +108,71 @@ h1.event-title {
 .action-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 570px; margin: 22px auto; }
 .action-button { display: flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; background: var(--navy); color: white; border: 1px solid var(--navy); padding: 14px 12px; font-family: 'Bodoni Moda', serif; font-size: .92rem; transition: transform .2s, background .2s; }
 .action-button:hover { transform: translateY(-2px); background: #2d3c91; } .action-button.secondary { background: transparent; color: var(--navy); } .action-button span { font-size: 1.25rem; }
+
+/* Orientações aos convidados */
+.guides-card {
+  position: relative; z-index: 1;
+  background: rgba(255,255,255,.94);
+  border: 1px solid #d3dfeb;
+  padding: 26px 22px;
+  margin: 24px auto;
+  max-width: 570px;
+  box-shadow: 0 12px 30px rgba(32,38,111,.06);
+  text-align: left;
+}
+.guides-card .eyebrow,
+.guides-card h2,
+.guides-intro,
+.guides-closing { text-align: center; }
+.guides-card h2 {
+  font-family: 'Allura', cursive;
+  color: var(--navy);
+  font-weight: 400;
+  font-size: clamp(3rem, 9vw, 3.8rem);
+  line-height: 1;
+  margin: 4px 0 10px;
+}
+.guides-intro {
+  font-size: 1.15rem;
+  line-height: 1.35;
+  color: #315b8b;
+  margin: 0 auto 18px;
+  max-width: 480px;
+}
+.guides-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.guides-list li {
+  padding: 12px 14px;
+  border-left: 2px solid var(--blue-soft);
+  background: rgba(251,250,249,.75);
+}
+.guides-list strong {
+  display: block;
+  font-family: 'Bodoni Moda', serif;
+  font-size: .92rem;
+  color: var(--navy);
+  margin-bottom: 3px;
+}
+.guides-list p {
+  margin: 0;
+  font-size: 1.12rem;
+  line-height: 1.3;
+  color: var(--ink);
+}
+.guides-closing {
+  margin: 20px auto 4px;
+  font-size: 1.2rem;
+  line-height: 1.35;
+  color: #315b8b;
+  max-width: 480px;
+}
+
 .rsvp-card h2 { font-size: 3.8rem; margin: 4px 0; }
 .rsvp-card > p:not(.eyebrow) { font-size: 1.1rem; line-height: 1.25; color: #62718d; }
 form { text-align: left; display: flex; flex-direction: column; gap: 9px; margin-top: 20px; }
@@ -129,6 +194,8 @@ footer { padding: 26px 10px 10px; position: relative; z-index: 3; } footer p { f
   .fine-frame { padding: 84px 14px 32px; }
   h1.event-title { font-size: clamp(3.3rem, 12vw, 4.6rem); margin-top: 8px; margin-bottom: 18px; max-width: 320px; }
   .action-grid { grid-template-columns: 1fr; }
+  .guides-card { padding: 22px 15px; }
+  .guides-list p { font-size: 1.05rem; }
   .address { font-size: 1.08rem; }
   .eyebrow { font-size: .66rem; }
 }
