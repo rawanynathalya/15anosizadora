@@ -1,0 +1,31 @@
+# Convite interativo — 15 anos da Izadora
+
+## O que está incluído
+- `index.html`: estrutura do convite.
+- `style.css`: aparência, envelope e animações.
+- `script.js`: abertura, pétalas, contagem regressiva e formulário.
+- `config.js`: número de WhatsApp que receberá as confirmações.
+- `assets/convite-izadora.jpg`: arte original enviada como referência.
+
+## Antes de publicar
+1. Abra `config.js`.
+2. No campo `whatsappNumber`, coloque o número da família com 55 + DDD + número, somente dígitos.
+   Exemplo fictício: `5562999999999`.
+3. Salve o arquivo.
+
+O formulário não grava respostas em um banco de dados. Ele prepara a mensagem e abre o WhatsApp para o convidado tocar em Enviar. Para receber confirmações sem depender do WhatsApp, será necessário conectar um formulário/serviço externo.
+
+## Publicar gratuitamente no GitHub Pages
+1. Crie um repositório público chamado `15-anos-izadora`.
+2. Envie todos os arquivos e a pasta `assets` para a raiz do repositório.
+3. No repositório, abra Settings → Pages.
+4. Em Build and deployment, escolha Deploy from a branch.
+5. Selecione `main` e `/ (root)`, depois Save.
+6. Aguarde a publicação e abra o endereço indicado pelo GitHub Pages.
+
+## Dados do convite
+- Data: 27 de fevereiro de 2027
+- Horário: 20h
+- Local informado na arte: Espaço 10, R. 10-A, Quadra 12, Lote 08, St. Garavelo, Res. Park, Aparecida de Goiânia - GO.
+
+O link do mapa é uma busca pelo nome do espaço e pela cidade. Confira o endereço/pino no Google Maps antes de compartilhar.
