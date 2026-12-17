@@ -21,11 +21,11 @@ body::before {
 .floral { position: fixed; z-index: 0; pointer-events: none; background-repeat:no-repeat; background-size:contain; }
 .floral-top {
   top: -22px; left: -18px; width: min(47vw, 440px); height: min(53vh, 470px);
-  background-image: url("assets/flores-canto-superior.png"); background-position:top left;
+  background-image: url("flores-canto-superior.png"); background-position:top left;
 }
 .floral-bottom {
   right: -14px; bottom: -18px; width: min(43vw, 390px); height: min(48vh, 430px);
-  background-image: url("assets/flores-canto-inferior.png"); background-position:bottom right;
+  background-image: url("flores-canto-inferior.png"); background-position:bottom right;
 }
 .watercolor { position:fixed; z-index:0; pointer-events:none; width:180px; height:360px; opacity:.22; filter:blur(1px); }
 .watercolor-left { left:-100px; bottom:10%; background:radial-gradient(ellipse,#8eb0d1 0%,#d9e5f0 48%,transparent 72%); }
