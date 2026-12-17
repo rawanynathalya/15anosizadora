@@ -1,7 +1,24 @@
-SITE DOS 15 ANOS DA IZADORA
+SITE DOS 15 ANOS DA IZADORA — VERSÃO ATUALIZADA
 
-Esta versão usa UMA única imagem floral completa no fundo, centralizada atrás do convite.
-Não há mais flores divididas em cantos. A imagem fica suave para preservar a leitura.
+Arquivos desta versão:
+- index.html
+- style.css
+- script.js
+- config.js
+- flores-izadora-lateral.png (composição floral azul completa enviada pela família)
+- convite-original-izadora.jpg (arte original de referência)
 
-No GitHub, envie/substitua index.html e style.css. Mantenha os demais arquivos e imagens.
-Mantenha também convite-original-izadora.jpg, flores-canto-superior.png e flores-canto-inferior.png.
+O visual usa as fontes do convite original: Bodoni Moda, Allura e Cormorant Garamond.
+A composição floral completa aparece na lateral, sem ser cortada em flores de cantos.
+A segunda página apresenta “15 anos da Izadora”.
+As confirmações de presença são encaminhadas para o WhatsApp 62993284854.
+
+COMO ATUALIZAR NO GITHUB:
+1. Abra o repositório 15anosizadora.
+2. Entre em Código e escolha Adicionar arquivo > Carregar arquivos.
+3. Extraia este ZIP no aparelho e selecione os arquivos acima (não envie o ZIP fechado).
+4. Confirme/substitua os arquivos com os mesmos nomes na raiz do repositório.
+5. Clique em Confirmar alterações.
+6. Aguarde alguns minutos e atualize o site publicado.
+
+Não apague o arquivo de imagem flores-izadora-lateral.png: ele é usado pelo style.css.

@@ -4,8 +4,7 @@ const intro = document.getElementById("intro");
 const invitation = document.getElementById("invitation");
 const sparkleLayer = document.getElementById("sparkles");
 
-// Pequenos pontos de luz, discretos, para dar movimento sem competir com as flores.
-for (let i = 0; i < 22; i++) {
+for (let i = 0; i < 18; i++) {
   const dot = document.createElement("span");
   dot.className = "sparkle";
   dot.style.left = `${8 + Math.random() * 84}%`;
@@ -46,11 +45,7 @@ document.getElementById("rsvpForm").addEventListener("submit", (event) => {
   const name = document.getElementById("guestName").value.trim();
   const quantity = document.getElementById("guestCount").value;
   const phone = (CONFIG.whatsappNumber || "").replace(/\D/g, "");
-  if (!name) return;
-  if (!phone) {
-    document.getElementById("formHelp").textContent = "O número de WhatsApp ainda não foi configurado.";
-    return;
-  }
+  if (!name || !phone) return;
   const message = `Olá! Confirmo minha presença nos 15 anos da Izadora.\nNome: ${name}\nQuantidade de pessoas: ${quantity}.`;
   window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`, "_blank", "noopener");
 });
